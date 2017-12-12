@@ -14,7 +14,7 @@ Prediction will be like :
 
 ### DATASET:
 
- Imdb dataset and then process it accordingly as you can see in “imdb_corpus_data_processing.py “where I took max length of corpus as 200.
+ Imdb dataset (http://ai.stanford.edu/~amaas/data/sentiment/) and then process it accordingly as you can see in “imdb_corpus_data_processing.py “where I took max length of corpus as 200.
 
 ### APPROACH:
 
